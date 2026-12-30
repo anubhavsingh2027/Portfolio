@@ -11,16 +11,16 @@ const experienceData = {
   role: "Backend AI Engineering Intern",
   company: "FlyRank AI",
   location: "Remote",
-  period: "July 2026 – Present",
+  period: "July 2026 – September 2026",
   summary:
-    "Working as a Backend AI Engineering Intern at FlyRank AI, gaining hands-on experience in backend development, AI engineering, and modern software engineering through structured projects, technical assignments, mentorship, and industry-focused learning.",
+    "Completed a Backend AI Engineering internship at FlyRank AI, gaining hands-on experience in backend development, AI engineering, and modern software engineering through structured projects, technical assignments, mentorship, and industry-focused learning.",
   highlights: [
-    "Participating in a structured Backend AI Engineering internship program.",
-    "Building AI-powered backend applications and scalable REST APIs.",
-    "Learning modern backend architecture, system design, and AI integration.",
-    "Completing hands-on technical assignments and real-world engineering projects.",
-    "Collaborating with mentors and a global community of interns from 130+ countries.",
-    "Strengthening software engineering, problem-solving, and backend development skills.",
+    "Completed a structured Backend AI Engineering internship program.",
+    "Built AI-powered backend applications and scalable REST APIs.",
+    "Applied modern backend architecture, system design, and AI integration.",
+    "Completed hands-on technical assignments and real-world engineering projects.",
+    "Collaborated with mentors and a global community of interns from 130+ countries.",
+    "Strengthened software engineering, problem-solving, and backend development skills.",
   ],
   techStack: [
     "Node.js",
@@ -63,7 +63,7 @@ function WorkExperience() {
                 <div className="lg:w-[35%]">
                   <div className="inline-flex items-center gap-2 rounded-full border border-neon-cyan/30 bg-neon-cyan/10 px-3 py-1 text-sm font-medium text-neon-cyan">
                     <FaBriefcase />
-                    Internship
+                    Internship · Completed
                   </div>
 
                   <h3 className="mt-5 text-3xl font-bold text-white">

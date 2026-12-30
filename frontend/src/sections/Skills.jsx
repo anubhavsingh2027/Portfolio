@@ -8,6 +8,10 @@ import {
   FaCode,
   FaTools,
   FaCloud,
+  FaBrain,
+  FaProjectDiagram,
+  FaNetworkWired,
+  FaShieldAlt,
 } from "react-icons/fa";
 
 const skillsData = {
@@ -19,6 +23,7 @@ const skillsData = {
       { name: "JavaScript", icon: "https://img.icons8.com/color/40/000000/javascript--v1.png", badge: "Primary" },
       { name: "HTML5", icon: "https://img.icons8.com/color/40/000000/html-5--v1.png", badge: "Working" },
       { name: "CSS3", icon: "https://img.icons8.com/color/40/000000/css3.png", badge: "Working" },
+      { name: "TypeScript", icon: "https://img.icons8.com/color/40/000000/typescript.png", badge: "Working" },
       { name: "Tailwind CSS", icon: "https://img.icons8.com/color/40/000000/tailwindcss.png", badge: "Primary" },
     ],
   },
@@ -52,7 +57,6 @@ const skillsData = {
       { name: "C", icon: "https://img.icons8.com/color/40/000000/c-programming.png", badge: "Working" },
       { name: "JavaScript", icon: "https://img.icons8.com/color/40/000000/javascript--v1.png", badge: "Primary" },
       { name: "Python", icon: "https://img.icons8.com/color/40/000000/python--v1.png", badge: "Working" },
-      { name: "TypeScript", icon: "https://img.icons8.com/color/40/000000/typescript.png", badge: "Learning" },
     ],
   },
   tools: {
@@ -74,6 +78,39 @@ const skillsData = {
       { name: "Render", icon: "https://img.icons8.com/color/40/000000/render.png", badge: "Working" },
       { name: "MongoDB Atlas", icon: "https://img.icons8.com/color/40/000000/mongodb.png", badge: "Working" },
       { name: "Cloud Hosting", icon: "https://img.icons8.com/color/40/000000/server.png", badge: "Working" },
+    ],
+  },
+  ai: {
+    icon: FaBrain,
+    title: "AI & Machine Learning",
+    skills: [
+      { name: "FastAPI", icon: FaServer, badge: "Working" },
+      { name: "Scikit-learn", icon: FaBrain, badge: "Working" },
+      { name: "TF-IDF", icon: FaCode, badge: "Working" },
+      { name: "Logistic Regression", icon: FaProjectDiagram, badge: "Working" },
+      { name: "Machine Learning Integration", icon: FaBrain, badge: "Working" },
+    ],
+  },
+  backgroundProcessing: {
+    icon: FaNetworkWired,
+    title: "Background Processing",
+    skills: [
+      { name: "BullMQ", icon: FaNetworkWired, badge: "Working" },
+      { name: "Background Workers", icon: FaServer, badge: "Working" },
+      { name: "Message Queues", icon: FaNetworkWired, badge: "Working" },
+      { name: "Event-Driven Architecture", icon: FaProjectDiagram, badge: "Working" },
+    ],
+  },
+  systemDesign: {
+    icon: FaProjectDiagram,
+    title: "System Design & Reliability",
+    skills: [
+      { name: "Multi-Tenant Architecture", icon: FaProjectDiagram, badge: "Working" },
+      { name: "Microservices", icon: FaNetworkWired, badge: "Working" },
+      { name: "Distributed Systems", icon: FaNetworkWired, badge: "Working" },
+      { name: "Fault Tolerance", icon: FaShieldAlt, badge: "Working" },
+      { name: "Concurrency Control", icon: FaProjectDiagram, badge: "Working" },
+      { name: "Prometheus Metrics", icon: FaCloud, badge: "Working" },
     ],
   },
 };
@@ -123,7 +160,9 @@ function Skills() {
                 style={{ animationDelay: `${index * 0.08}s` }}
               >
                 <Icon size={16} />
-                <span className="text-sm capitalize md:text-base">{category}</span>
+                <span className="text-sm md:text-base">
+                  {skillsData[category].title}
+                </span>
               </button>
             );
           })}

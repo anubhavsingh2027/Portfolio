@@ -11,7 +11,7 @@ function About() {
   useEffect(() => {
     if (!isVisible) return;
 
-    const targets = [15, 1000];
+    const targets = [15, 1100];
     targets.forEach((target, idx) => {
       if (numbersRef.current[idx]) {
         gsap.to(numbersRef.current[idx], {
@@ -74,7 +74,7 @@ function About() {
                   <FaCode className="text-lg text-neon-cyan" />
                 </div>
                 <p className="text-base font-medium leading-7 text-slate-700 sm:text-lg">
-                  I’m <span className="font-bold text-slate-950">Anubhav Singh</span>, a B.Tech CSE (AI) student building software that connects user experiences, APIs, and reliable backend systems.
+                  I’m <span className="font-bold text-slate-950">Anubhav Singh</span>, a Software Engineer focused on scalable backend systems, AI-powered applications, and distributed architectures.
                 </p>
               </div>
             </div>
@@ -85,7 +85,7 @@ function About() {
                   <FaRocket className="text-lg text-neon-purple" />
                 </div>
                 <p className="text-base font-medium leading-7 text-slate-700 sm:text-lg">
-                  My focus is backend development, full-stack product engineering, REST APIs, databases, authentication, and real-time systems. I enjoy turning ideas into maintainable builds that are practical, fast, and production-minded.
+                  I work with Node.js, Python, FastAPI, React, MongoDB, and Redis to build reliable real-world applications. I am pursuing a B.Tech in Computer Science and Engineering (Artificial Intelligence) at PSIT Kanpur, graduating in 2027.
                 </p>
               </div>
             </div>
@@ -96,7 +96,7 @@ function About() {
                   <FaHeart className="text-lg text-cyan-700" />
                 </div>
                 <p className="text-base font-medium leading-7 text-slate-700 sm:text-lg">
-                  I’m currently growing through a Backend AI Engineering internship and building projects around real APIs, scalable services, and AI-enabled workflows, with a strong interest in DSA and problem solving.
+                  I completed a Backend AI Engineering internship at FlyRank AI in September 2026. I have solved 1100+ DSA problems and maintained a 600+ day LeetCode streak while targeting Software Engineer, Backend Engineer, and Full Stack Engineer roles.
                 </p>
               </div>
             </div>
@@ -110,7 +110,7 @@ function About() {
               </div>
               <div className="text-center md:text-left">
                 <p className="bg-gradient-to-r from-neon-purple to-neon-cyan bg-clip-text text-4xl font-bold text-transparent md:text-5xl">
-                  <span ref={(el) => (numbersRef.current[1] = el)}>1000+</span>
+                  <span ref={(el) => (numbersRef.current[1] = el)}>1100+</span>
                 </p>
                 <p className="mt-2 text-sm font-semibold text-slate-600">DSA problems</p>
               </div>

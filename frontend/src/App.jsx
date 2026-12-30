@@ -112,7 +112,7 @@ function PortfolioHome() {
         <div className="w-full lg:w-1/2 flex flex-col justify-center items-center lg:items-start px-4 sm:px-6 md:px-10 pb-8 sm:pb-12 md:pb-16 relative z-10">
           <div className="w-full max-w-xl lg:max-w-2xl">
             <div className="mb-5 inline-flex items-center gap-2 border-l-2 border-neon-cyan pl-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-neon-cyan sm:text-[11px]">
-              B.Tech CSE (AI) student • Backend AI Engineering Intern
+              B.Tech CSE (AI) • PSIT Kanpur • Backend AI Intern, completed
             </div>
 
             <h1 className="mb-4 text-3xl font-extrabold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl">
@@ -122,10 +122,10 @@ function PortfolioHome() {
             </h1>
 
             <p className="mb-6 max-w-xl text-sm leading-relaxed text-gray-300 sm:text-base lg:text-lg">
-              I’m Anubhav Singh, a software engineer focused on full-stack
-              development, backend engineering, and AI-powered applications.
-              I care about clear APIs, useful interfaces, and systems that hold
-              up beyond the demo.
+              I’m Anubhav Singh, a software engineer focused on scalable
+              backend systems, AI-powered applications, and distributed
+              architectures. I build reliable products with Node.js, Python,
+              FastAPI, React, MongoDB, and Redis.
             </p>
 
             <div className="mb-8 flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -168,7 +168,7 @@ function PortfolioHome() {
               </div>
               <div className="text-center lg:text-left">
                 <p className="text-2xl font-bold text-cyan-400 sm:text-3xl">
-                  900+
+                  1100+
                 </p>
                 <p className="text-[11px] text-gray-300 sm:text-xs md:text-sm">
                   DSA problems
@@ -176,7 +176,7 @@ function PortfolioHome() {
               </div>
               <div className="text-center lg:text-left">
                 <p className="text-2xl font-bold text-cyan-400 sm:text-3xl">
-                  500+
+                  600+
                 </p>
                 <p className="text-[11px] text-gray-300 sm:text-xs md:text-sm">
                   Day LeetCode streak

@@ -41,6 +41,7 @@ function ProjectCard({
             <img
               src={image}
               alt={title}
+              loading="lazy"
               className={`h-full w-full object-cover transition-all duration-700 ${isHovered ? "scale-95 blur-md" : "scale-100 blur-none"}`}
             />
             <div

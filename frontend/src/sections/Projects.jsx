@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from "react";
 import { useIntersectionObserver } from "../hooks/useIntersectionObserver";
 import ProjectCard from "../components/ProjectCard";
+import SupportFlowShowcase from "../components/SupportFlowShowcase";
 import { FaSearch, FaSlidersH } from "react-icons/fa";
 
 const projectsData = [
@@ -324,6 +325,7 @@ function Projects() {
           </p>
           <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-neon-cyan to-neon-purple" />
         </div>
+        <SupportFlowShowcase />
         <div className="mb-8 flex flex-col gap-4 rounded-2xl border border-cyan-400/15 bg-slate-900/40 p-4 backdrop-blur-sm lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-wrap gap-2">
             {filters.map((filter) => (
