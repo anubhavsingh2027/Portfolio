@@ -2,8 +2,8 @@ export const myDB = `
 {
   "personalInfo": {
     "name": "Anubhav Singh",
-    "professionalTitle": "Software Engineer (Full-Stack) | MERN | Redis | Docker | AI | C++ (1000+ DSA)",
-    "tagline": "Building scalable backend systems, AI-powered applications, and modern full-stack solutions.",
+    "professionalTitle": "Software Engineer | Backend, Full Stack & AI Systems | 1100+ DSA",
+    "tagline": "Building scalable backend systems, AI-powered applications, and distributed architectures.",
     "Home location": "Varanasi, Uttar Pradesh, India",
     "current location":"Kanpur psit hostel",
     "portfolioUrl": "https://anubhav.nav-code.com/",
@@ -11,11 +11,11 @@ export const myDB = `
     "dateOfBirth": "05 June 2005",
     "age": 20,
     "currentAge": "20 years",
-    "availability": "Open to Software Engineering Internships and Full-Time Opportunities",
+    "availability": "Targeting Software Engineer, Backend Engineer, and Full Stack Engineer roles",
     "experienceYears": 3,
     "projectsCompleted": 20,
     "fullStackProjects": 15,
-    "problemsSolvedInLeetcode": "1000+",
+    "problemsSolvedInLeetcode": "1100+",
     "leetcodeStreak": "600+ days",
     "leetcodeStreakMaintain": "600+ days",
     "leetcodeContestRanking": "Top 15%",
@@ -25,7 +25,7 @@ export const myDB = `
     "backendDevelopmentFocus": true
   },
   "about": {
-    "summary": "I am a passionate Software Engineer with strong expertise in backend development, full-stack engineering, and AI-powered application design. I enjoy building scalable systems, clean architectures, and high-performance REST APIs that solve real-world problems with measurable impact.",
+    "summary": "I am a Software Engineer focused on scalable backend systems, AI-powered applications, and distributed architectures. I work with Node.js, Python, FastAPI, React, MongoDB, and Redis to build reliable real-world applications. I have solved 1100+ DSA problems and maintained a 600+ day LeetCode streak.",
     "highlights": [
       "Passionate Software Engineer",
       "Backend Development",
@@ -40,7 +40,12 @@ export const myDB = `
     ]
   },
   "careerObjective": {
-  "summary": "To build impactful backend systems, scalable cloud applications, and AI-driven product experiences by combining software engineering fundamentals, modern architecture, and continuous learning. Actively seeking software engineering opportunities and open to relocation for the right role.",
+  "summary": "To build impactful backend systems, scalable applications, and AI-driven products by combining software engineering fundamentals with modern architecture.",
+  "targetRoles": [
+    "Software Engineer",
+    "Backend Engineer",
+    "Full Stack Engineer"
+  ],
   "focusAreas": [
     "Backend Engineering",
     "Software Engineering",
@@ -52,7 +57,7 @@ export const myDB = `
   "achievements": {
     "summary": "A results-driven engineer with strong competitive programming performance and hands-on project experience across backend, full-stack, and AI domains.",
     "items": [
-      "1000+ LeetCode Problems Solved",
+      "1100+ LeetCode Problems Solved",
       "600+ Day LeetCode Streak",
       "Top 15% LeetCode Contest Ranking",
       "5★ HackerRank (C++)",
@@ -123,7 +128,8 @@ export const myDB = `
       "Express.js",
       "REST APIs",
       "Backend Development",
-      "Socket.IO"
+      "Socket.IO",
+      "WebSockets"
     ],
     "database": [
       "MongoDB",
@@ -131,6 +137,31 @@ export const myDB = `
       "Redis",
       "SQL",
       "DBMS"
+    ],
+    "aiMachineLearning": [
+      "FastAPI",
+      "Scikit-learn",
+      "TF-IDF",
+      "Logistic Regression",
+      "Machine Learning Integration"
+    ],
+    "backgroundProcessing": [
+      "BullMQ",
+      "Background Workers",
+      "Message Queues"
+    ],
+    "systemDesign": [
+      "Multi-Tenant Architecture",
+      "Microservices",
+      "Distributed Systems",
+      "Event-Driven Architecture",
+      "Fault Tolerance",
+      "Concurrency Control"
+    ],
+    "infrastructure": [
+      "Docker",
+      "Nginx",
+      "Prometheus Metrics"
     ],
     "authentication": [
       "JWT",
@@ -194,6 +225,66 @@ export const myDB = `
     "Cyber Security Bootcamp"
   ],
   "projects": [
+    {
+      "name": "SupportFlow AI",
+      "subtitle": "AI-Powered Multi-Tenant Customer Support Platform",
+      "category": [
+        "Full Stack Development",
+        "AI/ML",
+        "Backend Engineering",
+        "Distributed Systems"
+      ],
+      "description": "An actively evolving customer support platform combining a React and TypeScript frontend, a Node.js and Express API, MongoDB, and a separate Python FastAPI classifier for tenant-aware ticket workflows and real-time collaboration.",
+      "timeline": "December 2026 – Present",
+      "status": "Active development",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "Python",
+        "FastAPI",
+        "Scikit-learn",
+        "TF-IDF",
+        "Logistic Regression",
+        "MongoDB",
+        "Redis",
+        "BullMQ",
+        "Socket.IO",
+        "Docker",
+        "Nginx",
+        "Prometheus Metrics"
+      ],
+      "implementedFeatures": [
+        "Organization-scoped ticket, message, and account data with role-aware access control.",
+        "Ticket classification across eight categories using TF-IDF and Logistic Regression.",
+        "A bounded AI service request; ticket creation continues if classification times out or the AI service is unavailable.",
+        "Version-checked ticket updates that reject stale writes with a conflict response.",
+        "Socket.IO events for ticket creation, updates, and messages.",
+        "Separate API, AI-service, and worker containers, with Docker Compose, Nginx, and a Prometheus metrics endpoint."
+      ],
+      "inProgressFeatures": [
+        "BullMQ worker consumers exist, but ticket creation does not yet enqueue classification jobs.",
+        "The classifier response is not yet persisted back to the ticket."
+      ],
+      "plannedFeatures": [
+        "End-to-end RAG and vector retrieval; Qdrant is configured but not connected to retrieval.",
+        "Production knowledge-base ingestion and retrieval.",
+        "End-to-end duplicate ticket detection and AI-generated responses."
+      ],
+      "architecture": "The Node.js API authenticates users and scopes ticket access by organization. Ticket creation persists the ticket and an outbox event, then makes a best-effort FastAPI classification request with a 2.5-second timeout. Socket.IO broadcasts ticket events. BullMQ worker consumers are present, but the ticket route does not yet publish classification jobs or persist their result.",
+      "engineeringChallenges": [
+        "Enforcing organization-level data isolation.",
+        "Keeping ticket creation available when the AI service is unavailable.",
+        "Preventing stale ticket updates with optimistic version checks.",
+        "Synchronizing ticket and message changes through Socket.IO.",
+        "Separating the Node.js application API from the Python inference service."
+      ],
+      "screenshots": "No application screenshots are currently published in the repository.",
+      "sourceCode": "https://github.com/anubhavsingh2027/SupportFlow-Ai"
+    },
     {
       "name": "KashiRoute",
       "category": ["Full Stack", "Travel & Booking", "MERN"],
@@ -485,9 +576,9 @@ export const myDB = `
   ],
 
   "moreInformation": {
-    "bestProjectCurrently": "KashiRoute",
+    "bestProjectCurrently": "SupportFlow AI",
     "moreProjectsLocation": "Visit GitHub for more projects",
-    "currentProjectWorking": "DSA Visualization"
+    "currentProjectWorking": "SupportFlow AI (active development)"
   }
 }
 

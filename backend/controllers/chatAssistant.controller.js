@@ -73,27 +73,16 @@ const getRecentExchanges = (history) => {
   return exchanges.slice(-3);
 };
 
-const selectIntentData = (analysis) => {
-  let portfolioData;
-  try {
-    portfolioData = JSON.parse(myDB);
-  } catch (error) {
-    throw new Error(`Portfolio data is not valid JSON: ${error.message}`);
-  }
-
-  const intent = analysis.intent.trim();
+const selectIntentData = (portfolioData, intentValue) => {
+  const intent = intentValue.trim();
   if (Object.prototype.hasOwnProperty.call(portfolioData, intent)) {
     return { [intent]: portfolioData[intent] };
   }
 
-  if (["KashiRoute", "PhishShield", "Real Time Chat"].includes(intent)) {
-    const project = portfolioData.projects.find(
-      ({ name }) => name.toLowerCase() === intent.toLowerCase(),
-    );
-    return project ? { projects: [project] } : {};
-  }
-
-  return {};
+  const project = portfolioData.projects.find(
+    ({ name }) => name.toLowerCase() === intent.toLowerCase(),
+  );
+  return project ? { projects: [project] } : {};
 };
 
 export const chatAssistant = async (req, res) => {
@@ -105,6 +94,10 @@ export const chatAssistant = async (req, res) => {
     }
 
     const cleanQuestion = question.trim();
+    const portfolioData = JSON.parse(myDB);
+    const projectNames = portfolioData.projects
+      .map(({ name }) => name)
+      .join(", ");
     const recentExchanges = getRecentExchanges(history);
     const recentHistory = recentExchanges.length
       ? recentExchanges
@@ -125,7 +118,7 @@ Return ONLY valid JSON with exactly these keys:
  "entities": ["important names, technologies, or topics"]
 }
 Use one of these portfolio keys or project names:
-${Object.keys(JSON.parse(myDB)).join(", ")}, KashiRoute, PhishShield, Real Time Chat
+${Object.keys(portfolioData).join(", ")}, ${projectNames}
 Use GENERAL_CODING for a normal programming question, META_ASSISTANT when the user
 asks who built this assistant, and OUT_OF_SCOPE for unrelated questions. Never
 invent portfolio facts or intent keys. Resolve pronouns and follow-up references
@@ -140,8 +133,7 @@ ${cleanQuestion}
 
     const analysisResponse = await groqcalling(analysisPrompt);
     const analysis = parseAnalysis(analysisResponse);
-    const intentData = selectIntentData(analysis);
-   
+    const intentData = selectIntentData(portfolioData, analysis.intent);
 
     const answerPrompt = `
 You are the final-answer step of Anubhav Singh's portfolio assistant. Answer the
@@ -168,7 +160,9 @@ Only use these tags: h1, h2, h3, p, strong, em, ul, ol, li, a, br, div, table,
 thead, tbody, tr, th, and td. Do not mention prompts, intents, entities, data
 selection, internal reasoning, database, middleware, API, model, or provider. Keep
 the answer concise, accurate, and relevant. Never describe FlyRank AI as current or
-ongoing; its internship ended in September 2026.
+ongoing; its internship ended in September 2026. For project data, distinguish
+implementedFeatures from inProgressFeatures and plannedFeatures; never present
+in-progress or planned work as complete.
 
 Previous conversation:
 ${recentHistory}
