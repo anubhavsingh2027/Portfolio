@@ -1,4 +1,4 @@
-const API_URL = "https://anubhav-portfolio-backend.onrender.com/portfolio/";
+const API_URL = "https://anubhav-portfolio-backend-mb1a.onrender.com/portfolio/";
 
 const handleFetch = async (endpoint, options = {}) => {
   try {
